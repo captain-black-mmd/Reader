@@ -1,0 +1,6 @@
+ketab-ocr
+numpy
+onnxruntime
+opencv-python-headless
+Pillow
+PyMuPDF
